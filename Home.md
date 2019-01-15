@@ -55,7 +55,7 @@ RPC:Dubbo
 ## 架构模型
 
 ### 爬虫任务执行流程模型
-![](https://pan.baidu.com/disk/home?errno=0&errmsg=Auth%20Login%20Sucess&&bduss=&ssnerror=0&traceid=#/all?vmode=list&path=%2Fjpg)
+![https://pan.baidu.com/s/1IZ3Qp948lJtjZSVExfc44Q](https://pan.baidu.com/s/1IZ3Qp948lJtjZSVExfc44Q)
 
 
 
