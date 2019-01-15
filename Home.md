@@ -55,10 +55,7 @@ RPC:Dubbo
 ## 架构模型
 
 ### 爬虫任务执行流程模型
-![https://pan.baidu.com/s/1IZ3Qp948lJtjZSVExfc44Q](https://pan.baidu.com/s/1IZ3Qp948lJtjZSVExfc44Q)
-
-
-
+![](https://thumbnail0.baidupcs.com/thumbnail/5faa5bcdc2e9a3479f8afac5524f3d09?fid=959211934-250528-998149482839502&time=1547553600&rt=sh&sign=FDTAER-DCb740ccc5511e5e8fedcff06b081203-zzsr0ecjvnGLCHRT1YOOmM5np4k%3D&expires=8h&chkv=0&chkbd=0&chkpc=&dp-logid=344161483195566237&dp-callid=0&size=c710_u400&quality=100&vuk=-&ft=video)
 
 
 
