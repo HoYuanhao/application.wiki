@@ -3,11 +3,11 @@
 ***
 
 ## 项目采用技术
-语言:JDK8
+语言:JDK-8\groovy
 
-搜索服务:ElasticSearch
+搜索服务:ElasticSearch 6.5.x
 
-数据库:MySQl
+数据库:MySQl5.7
 
 noSQL:Redis、Zookeeper
 
@@ -24,6 +24,35 @@ RPC:Dubbo
 配置中心:Spring Cloud Config
 
 任务调度中心:XXL-Job
+
+前端技术:VUE、Element-ui
+
+## 项目分包说明
+* application-common
+
+通用的service接口以及model的集合包
+
+* application-config
+
+配置中心服务,主要负责配置的拉取推送以及配置的实时更新，基于Spring Cloud Config
+
+* application-console
+
+爬虫管理控制台前端控制器集合，通过远程调用Dubbo实现业务层负载均衡,服务主要起到控制前端页面作用,dubbo服务的消费者
+
+* application-console-server
+
+爬虫管理控制台的后端服务集合，dubbo服务的生产者，主要作用是暴露接口给消费者调用，对console提供增删改查服务,接收前端启动爬虫请求并将请求发送到MQ，由MQ消费者执行爬虫爬取信息服务
+
+* application-index（目前不用）
+
+主要是用来外部引用页面跳转到控制台
+
+*application-spider-server
+
+爬虫服务具体实现,通过消费爬虫MQ生产者消息触发爬虫服务,启动线程数量由Task的ProcessNum属性控制
+
+
 
 
 
