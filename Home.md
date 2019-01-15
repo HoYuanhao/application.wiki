@@ -48,9 +48,15 @@ RPC:Dubbo
 
 主要是用来外部引用页面跳转到控制台
 
-*application-spider-server
+* application-spider-server
 
 爬虫服务具体实现,通过消费爬虫MQ生产者消息触发爬虫服务,启动线程数量由Task的ProcessNum属性控制
+
+## 架构模型
+
+### 爬虫任务执行流程模型
+![](https://pan.baidu.com/disk/home?errno=0&errmsg=Auth%20Login%20Sucess&&bduss=&ssnerror=0&traceid=#/all?vmode=list&path=%2Fjpg)
+
 
 
 
